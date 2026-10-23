@@ -13,6 +13,7 @@ env:
   PRIVATE_REPO: vd99/carnet_de_tir
   APP_NAME: carnet_de_tir
   BUNDLE_ID: com.vd99.carnet_de_tir
+  FLUTTER_VERSION: "3.47.5"
 
 jobs:
   resolve-tag:
@@ -40,7 +41,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: "stable"
-          flutter-version: "3.47.5"
+          flutter-version: ${{ env.FLUTTER_VERSION }}
 
       - name: Restore keystore
         run: |
@@ -98,6 +99,7 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: "stable"
+          flutter-version: ${{ env.FLUTTER_VERSION }}
 
       - run: flutter pub get
 
