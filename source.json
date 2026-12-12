@@ -7,13 +7,20 @@
       "name": "Carnet de tir",
       "bundleIdentifier": "com.example.carnetDeTir",
       "developerName": "Vivien DEMEULENAERE",
-      "version": "1.4.5",
-      "versionDate": "2026-12-11",
-      "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.5/carnet_de_tir-1.4.5.ipa",
+      "version": "1.4.6",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.6/carnet_de_tir-1.4.6.ipa",
       "localizedDescription": "Application pour l'arbalète field",
       "iconURL": "https://vd99.github.io/carnet_de_tir_installation/icon.png",
-      "size": 21192249,
+      "size": 21201478,
       "versions": [
+        {
+          "version": "1.4.6",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.6/carnet_de_tir-1.4.6.ipa",
+          "size": 21201478,
+          "localizedDescription": "Auto update"
+        },
         {
           "version": "1.4.5",
           "date": "2026-12-11",
