@@ -7,13 +7,167 @@
       "name": "Carnet de tir",
       "bundleIdentifier": "com.example.carnetDeTir",
       "developerName": "Vivien DEMEULENAERE",
-      "version": "1.3.4",
-      "versionDate": "2026-10-22",
-      "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.4/carnet_de_tir-1.3.4.ipa",
+      "version": "1.6.5",
+      "versionDate": "2026-12-23",
+      "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.6.5/carnet_de_tir-1.6.5.ipa",
       "localizedDescription": "Application pour l'arbalète field",
       "iconURL": "https://vd99.github.io/carnet_de_tir_installation/icon.png",
-      "size": 21099176,
+      "size": 21248447,
       "versions": [
+        {
+          "version": "1.6.5",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.6.5/carnet_de_tir-1.6.5.ipa",
+          "size": 21248447,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.6.4/carnet_de_tir-1.6.4.ipa",
+          "size": 21244353,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.6.2",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.6.2/carnet_de_tir-1.6.2.ipa",
+          "size": 21237941,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.6.1/carnet_de_tir-1.6.1.ipa",
+          "size": 21234511,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-12-19",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.6.0/carnet_de_tir-1.6.0.ipa",
+          "size": 21235943,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.5.3",
+          "date": "2026-12-18",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.5.3/carnet_de_tir-1.5.3.ipa",
+          "size": 21232627,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.5.2/carnet_de_tir-1.5.2.ipa",
+          "size": 21228745,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.5.1/carnet_de_tir-1.5.1.ipa",
+          "size": 21214685,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-12-13",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.5.0/carnet_de_tir-1.5.0.ipa",
+          "size": 21206360,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.6",
+          "date": "2026-12-12",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.6/carnet_de_tir-1.4.6.ipa",
+          "size": 21201478,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.5",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.5/carnet_de_tir-1.4.5.ipa",
+          "size": 21192249,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.4",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.4/carnet_de_tir-1.4.4.ipa",
+          "size": 21246027,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.3",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.3/carnet_de_tir-1.4.3.ipa",
+          "size": 21237355,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.2/carnet_de_tir-1.4.2.ipa",
+          "size": 21223116,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.1/carnet_de_tir-1.4.1.ipa",
+          "size": 21210645,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.4.0/carnet_de_tir-1.4.0.ipa",
+          "size": 21212473,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.3.10",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.10/carnet_de_tir-1.3.10.ipa",
+          "size": 21150009,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.3.9",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.9/carnet_de_tir-1.3.9.ipa",
+          "size": 21146165,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.3.8",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.8/carnet_de_tir-1.3.8.ipa",
+          "size": 21146300,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.3.7",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.7/carnet_de_tir-1.3.7.ipa",
+          "size": 21143592,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.3.6",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.6/carnet_de_tir-1.3.6.ipa",
+          "size": 21137713,
+          "localizedDescription": "Auto update"
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/vd99/carnet_de_tir_installation/releases/download/v1.3.5/carnet_de_tir-1.3.5.ipa",
+          "size": 21130221,
+          "localizedDescription": "Auto update"
+        },
         {
           "version": "1.3.4",
           "date": "2026-10-22",
