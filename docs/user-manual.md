@@ -40,7 +40,7 @@ Pour passer d'un onglet à l'autre, utiliser le bouton situé en haut à gauche,
 
 ### Ajouter un tireur
 
-La plupart des données de l'application étant liées à un tireur, il est conseillé d'en ajouter un dès le début à l'aide du bouton `+` situé en bas à droite. Il faut ensuite renseigner au minimum un prénom, et éventuellement un nom. Le tireur est alors enregistré et apparaît dans la liste.
+La plupart des données de l'application étant liées à un tireur, il est conseillé d'en ajouter un dès le début à l'aide du bouton `+` situé en bas à droite ou bien en utilisant le bouton central *Ajouter un tireur*. Il faut ensuite renseigner au minimum un prénom, éventuellement un nom et une catégorie. Le tireur est alors enregistré et apparaît dans la liste.
 
 <table align="center">
   <tr>
@@ -109,9 +109,9 @@ Pour ajouter un arc, appuyer sur la carte de l'arbalète concernée. Une page ap
 
 Certains réglages sont créés automatiquement à l'ajout d'une arbalète ou d'un arc.
 
-#### Réglages généraux
+#### Réglages fixes
 
-Ces réglages sont considérés comme fixes. Pour éviter de les noter pour chaque arc et chaque distance, ils sont regroupés dans une section dédiée. Par défaut, il s'agit de :
+ Pour éviter de noter pour chaque arc et chaque distance les réglages invariants, ces derniers sont regroupés dans une section dédiée. Par défaut, il s'agit de :
 
 - la hauteur de busc ;
 - la hauteur de crochet ;
@@ -119,7 +119,7 @@ Ces réglages sont considérés comme fixes. Pour éviter de les noter pour chaq
 
 <table align="center">
   <tr>
-    <td align="center"><img src="images/global-settings.png" alt="Réglages généraux d'une arbalète" width="260"><br><sub>Réglages généraux</sub></td>
+    <td align="center"><img src="images/global-settings.png" alt="Réglages généraux d'une arbalète" width="260"><br><sub>Réglages fixes</sub></td>
   </tr>
 </table>
 
@@ -177,7 +177,7 @@ Un réglage créé peut être modifié en appuyant dessus.
 
 Par défaut, les réglages numériques sont verrouillés pour éviter les appuis accidentels. Pour les modifier, appuyer sur le cadenas en haut à gauche de la barre d'outils, puis faire défiler le curseur. Pour un réglage plus fin, les boutons `-` et `+` sont disponibles. Les flèches situées à côté du cadenas permettent de défaire ou de refaire une action.
 
-Les bornes et l'orientation du réglage sont modifiables via le stylo en bas à gauche.
+Les bornes et l'orientation du réglage sont modifiables via le stylo en bas à droite.
 
 <table align="center">
   <tr>
@@ -212,8 +212,8 @@ Sur la page qui affiche les réglages généraux et la liste des arcs, le bouton
 
 <table align="center">
   <tr>
-    <td align="center"><img src="images/export-crossbow-settings.png" alt="Bouton d'export PDF des réglages" width="260"><br><sub>Bouton d'export PDF</sub></td>
-    <td align="center"><img src="images/crossbow-settings-pdf.png" alt="Aperçu du PDF des réglages" width="260"><br><sub>PDF des réglages</sub></td>
+    <td align="center"><img src="images/export-crossbow-settings.png" alt="Dialogue d'export PDF des réglages" width="260"><br><sub>Bouton d'export PDF</sub></td>
+    <td align="center"><img src="images/crossbow-settings-pdf.png" alt="Aperçu du PDF des réglages" width="260"><br><sub>PDF des réglages</sub></td>   
   </tr>
 </table>
 
@@ -269,9 +269,13 @@ Dans l'onglet **Groupements de flèches**, il est possible de constituer des gro
 
 <table align="center">
   <tr>
-    <td align="center"><img src="images/multi-arrow-groups.png" alt="Groupements de flèches calculés" width="260"><br><sub>Groupements calculés</sub></td>
+    <td align="center"><img src="images/centered-arrow-set.png" alt="Liste des flèches d'un lot après recentrage" width="220"><br><sub>Flèches d'un lot après recentrage</sub></td>
+    <td align="center"><img src="images/multi-arrow-groups.png" alt="Groupements de flèches calculés" width="200"><br><sub>Groupements calculés</sub></td>
   </tr>
 </table>
+
+> [!TIP]
+> Il est possible de décaler toutes les impacts de manière à ce que la flèche la plus centrale du lot soit au milieu afin de mieux visualiser. Pour cela, il suffit d'appuyer sur le bouton à côté du sélecteur de distance dans la grille des flèches.
 
 ### Ajouter ou supprimer des flèches
 
@@ -370,11 +374,11 @@ Un chronomètre est également disponible pendant la saisie. Voir la section [Ch
 
 Une vue plus globale du match s'obtient en appuyant sur le bouton en forme de feuille, sur la page qui affiche toutes les séries.
 
-Elle comprend une grille avec toutes les volées, ainsi qu'un onglet d'informations dans lequel la date et le lieu sont configurables. Il est également possible d'y ajouter une **étiquette** préfixée d'un `#`, afin de pouvoir filtrer par la suite, ou des notes libres.
+Elle comprend une grille avec toutes les volées, ainsi qu'un onglet d'informations dans lequel la date, le lieu et le type de compétition ou entraînement sont configurables. Il est également possible d'y ajouter une **étiquette** préfixée d'un `#`, afin de pouvoir filtrer par la suite, ou des notes libres.
 
 <table align="center">
   <tr>
-    <td align="center"><img src="images/ir-900-series.png" alt="Liste des séries d'un IR 900" width="220"><br><sub>Séries du match</sub></td>
+    <td align="center"><img src="images/competitions-list.png" alt="Liste des compétitions" width="220"><br><sub>Liste personnalisable des compétitions</sub></td>
     <td align="center"><img src="images/ir-900-grid-view.png" alt="Grille des volées" width="220"><br><sub>Grille des volées</sub></td>
     <td align="center"><img src="images/ir-900-info-view.png" alt="Informations du match" width="220"><br><sub>Informations du match</sub></td>
   </tr>
@@ -461,7 +465,7 @@ Les temps de préparation et de tir sont configurables pour chaque distance. Un 
   </tr>
   <tr>
     <td align="center"><img src="images/timer-green.png" alt="Chronomètre en phase de tir" width="260"><br><sub>Phase de tir</sub></td>
-    <td align="center"><img src="images/timer-orange.png" alt="Chronomètre en phase d'avertissement" width="260"><br><sub>Avertissement (30 secondes restantes)</sub></td>
+    <td align="center"><img src="images/timer-orange.png" alt="Chronomètre en phase d'avertissement" width="260"><br><sub>Avertissement (Moins de 30 secondes restantes)</sub></td>
   </tr>
 </table>
 
